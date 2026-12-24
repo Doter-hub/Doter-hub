@@ -2,7 +2,7 @@
 
 I'm based in Turin, Italy, and I build tools that change how you interact with a Linux desktop: hand gestures, on-screen companions and AI that runs locally.
 
-## Featured project
+## Featured projects
 
 ### [handctl](https://github.com/Doter-hub/handctl)
 
@@ -10,10 +10,17 @@ Control your Linux desktop with hand gestures, using just a webcam. It recognise
 
 `Python` · `MediaPipe` · `OpenCV` · `Hyprland`
 
+### [Root](https://github.com/Doter-hub/root)
+
+A little green sprout with root access to your status bar. It shows what Claude Code is doing, and its panels let you follow the work and reply without leaving your current window.
+
+[![Root working, finished, asking for permission, waiting and asleep](https://raw.githubusercontent.com/Doter-hub/root/main/docs/states.gif)](https://github.com/Doter-hub/root)
+
+`Python` · `GTK` · `Waybar` · `Hyprland`
+
 ## What I'm working on
 
 - **Gaze focus**: moving the focus to the window you're looking at, with an ordinary webcam
-- **A pixel-art desktop companion** that shows what an AI coding assistant is doing
 - **My desktop setup**: Arch Linux, Hyprland and Waybar
 
 ## Contact
