@@ -1,8 +1,10 @@
 # Hi, I'm Andrea 👋
 
-I'm based in Turin, Italy, and I build tools that change how you interact with a Linux desktop: hand gestures, on-screen companions and AI that runs locally.
+I'm a student in Turin, Italy, and my other home is in Genoa.
 
-## Featured projects
+Everything I build has one goal: **the Arch Linux setup of my dreams**. When a piece of it works well, I share it here so others can use it, change it and make it their own.
+
+## Pieces of the dream setup
 
 ### [handctl](https://github.com/Doter-hub/handctl)
 
@@ -21,8 +23,10 @@ A little green sprout with root access to your status bar. It shows what Claude 
 ## What I'm working on
 
 - **Gaze focus**: moving the focus to the window you're looking at, with an ordinary webcam
-- **My desktop setup**: Arch Linux, Hyprland and Waybar
+- **The desktop that ties it all together**: Arch Linux, Hyprland and Waybar
 
 ## Contact
+
+Tried one of my projects, or have an idea for it? Open an issue on its repository, or find me on LinkedIn.
 
 [LinkedIn](https://www.linkedin.com/in/andrea-domeniconi06)
