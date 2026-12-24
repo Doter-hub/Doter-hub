@@ -1,8 +1,18 @@
 # Hi, I'm Andrea 👋
 
-I'm a student in Turin, Italy, and my other home is in Genoa.
+I'm training as a **SOC Analyst** at ITS ICT in Turin, and I'm co-founder and Security Lead of **[NEFI OS](https://github.com/nefios/NEFI-OS)**. My other home is in Genoa.
 
-Everything I build has one goal: **the Arch Linux setup of my dreams**. When a piece of it works well, I share it here so others can use it, change it and make it their own.
+I focus on defensive security: monitoring, threat detection and incident response. In the lab I also study how attackers work, using MITRE ATT&CK, to write better detections.
+
+In my own time I'm building **the Arch Linux setup of my dreams**. When a piece of it works well, I share it here so others can use it and make it their own.
+
+## Security
+
+### [NEFI OS](https://github.com/nefios/NEFI-OS)
+
+A Debian 13 based Linux distribution for Blue Teams. It brings hardening, monitoring, forensics and incident response together in one desktop application, and ships defensive tools only. Currently in pre-release.
+
+`Linux` · `Blue Team` · `DFIR` · `Threat hunting`
 
 ## Pieces of the dream setup
 
@@ -25,8 +35,15 @@ A little green sprout with root access to your status bar. It shows what Claude 
 - **Gaze focus**: moving the focus to the window you're looking at, with an ordinary webcam
 - **The desktop that ties it all together**: Arch Linux, Hyprland and Waybar
 
+## Background
+
+- **SOC Analyst (EQF 5)**, ITS ICT, Turin · 2025–2027
+- **Diploma in electronics and electrical engineering**, IIS Patetta, Cairo Montenotte · 2020–2025, with a focus on industrial automation
+- **Certifications**: Ethical Hacker, Data Science Essentials with Python, Registered Scrum Basics™
+- **Languages**: Italian, English (B2)
+
 ## Contact
 
-Tried one of my projects, or have an idea for it? Open an issue on its repository, or find me on LinkedIn.
+Tried one of my projects, or have an idea for it? Open an issue on its repository.
 
-[LinkedIn](https://www.linkedin.com/in/andrea-domeniconi06)
+[LinkedIn](https://www.linkedin.com/in/andrea-domeniconi06) · [Website](https://andrea-domeniconi.netlify.app/)
