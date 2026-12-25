@@ -22,9 +22,17 @@ Control your Linux desktop with hand gestures, using just a webcam. It recognise
 
 `Python` · `MediaPipe` · `OpenCV` · `Hyprland`
 
+### [blackhole-wall](https://github.com/Doter-hub/blackhole-wall)
+
+A black hole wallpaper that wakes up when you open a terminal: it moves, explodes, and its dots become the text of the new window.
+
+[![Two black holes merge, explode and become a terminal](https://raw.githubusercontent.com/Doter-hub/blackhole-wall/main/docs/demo.gif)](https://github.com/Doter-hub/blackhole-wall)
+
+`C++` · `OpenGL` · `Wayland` · `Hyprland`
+
 ### [Root](https://github.com/Doter-hub/root)
 
-A little green sprout with root access to your status bar. It shows what Claude Code is doing, and its panels let you follow the work and reply without leaving your current window.
+A little sprout, or onion, with root access to your status bar. It shows what Claude Code is doing, and its panels let you follow the work and reply without leaving your current window.
 
 [![Root working, finished, asking for permission, waiting and asleep](https://raw.githubusercontent.com/Doter-hub/root/main/docs/states.gif)](https://github.com/Doter-hub/root)
 
