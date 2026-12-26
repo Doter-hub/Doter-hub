@@ -40,7 +40,7 @@ A Debian 13 based Linux distribution for Blue Teams: hardening, monitoring, fore
 
 ### [blackhole-wall](https://github.com/Doter-hub/blackhole-wall)
 
-A black hole wallpaper that wakes up when you open a terminal: it moves, explodes, and its dots become the text of the new window.
+Four dot-art wallpapers that wake up when you open a terminal: the black hole explodes, the Death Star fires, and their dots become the text of the new window.
 
 `C++` `OpenGL` `Wayland`
 
@@ -51,7 +51,7 @@ A black hole wallpaper that wakes up when you open a terminal: it moves, explode
 
 ### [Root](https://github.com/Doter-hub/root)
 
-A little sprout, or onion, with root access to your status bar. It shows what Claude Code is doing, and its panels let you reply without leaving your window.
+A little sprout, or onion, with root access to your status bar. It shows what Claude Code is doing, and its panels let you reply without leaving your window. With **[root-phone](https://github.com/Doter-hub/root-phone)** it follows me on my phone too.
 
 `Python` `GTK` `Waybar`
 
